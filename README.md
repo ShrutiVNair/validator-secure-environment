@@ -96,3 +96,7 @@ No quantitative results are published here.
     ├── multi-user-browser-ide.md   # pilot design: one Linux user + IDE process per reviewer
     └── task-queue-and-qc.md        # queue assignment, 3 reviewers per task, QC stage, data model
 ```
+
+---
+
+By [Shruti Vinod Nair](https://github.com/ShrutiVNair) · Portfolio: [shrutivnair.vercel.app](https://shrutivnair.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shrutivnair/)
